@@ -24,9 +24,9 @@ export const Sidebar = () => {
     const pathname = usePathname();
 
     useEffect(() => {
-        fetch("data/data.json")
+        fetch("/data/data.json")
         .then((res) => res.json())
-        .then((data) => SetSidebarItems(data))
+        .then((data) => SetSidebarItems(data.navigation))
     }, [])
 
     return <div className={`relative z-10 transition-all duration-300 ease-in-out flex-shrink-0 ${
