@@ -80,5 +80,52 @@
     { "name": "Wireless Mouse", "Retention": 2000, "Revenue": 3500, "Profit": 3000 },
     { "name": "Noise Cancelling Headphones", "Retention": 2800, "Revenue": 1500, "Profit": 3300 },
     { "name": "4K Monitor", "Retention": 1500, "Revenue": 6000, "Profit": 2200 }
+  ],
+  "products": [
+    {
+      "id": "A7F3D67",
+      "name": "Smartphone",
+      "category": "Electronics",
+      "price": 699.99,
+      "stock": 120,
+      "sales": 5200,
+      "image": "/products/images/smartphone.jpg"
+    },
+    {
+      "id": "B6E4F24",
+      "name": "Laptop",
+      "category": "Electronics",
+      "price": 1299.99,
+      "stock": 75,
+      "sales": 4300,
+      "image": "/products/images/laptop.jpg"
+    },
+    {
+      "id": "C5D2A89",
+      "name": "Coffee Table",
+      "category": "Home",
+      "price": 249.99,
+      "stock": 95,
+      "sales": 3100,
+      "image": "/products/images/coffeetable.jpg"
+    },
+    {
+      "id": "D4B7C34",
+      "name": "Mouse",
+      "category": "Electronics",
+      "price": 49.99,
+      "stock": 180,
+      "sales": 2500,
+      "image": "/products/images/mouse.jpg"
+    },
+    {
+      "id": "E3A5623",
+      "name": "Running Shoes",
+      "category": "Sports",
+      "price": 119.99,
+      "stock": 200,
+      "sales": 2000,
+      "image": "/products/images/runningshoes.jpg"
+    }
   ]
 }
